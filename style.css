@@ -1,0 +1,60 @@
+.introduction{
+    color: aliceblue;
+    background-color: blue;
+    width: 80%;
+    margin: auto;
+    font-size: larger;
+    padding: 10px;
+    text-align: center;
+    border: 15px groove darkblue;
+    
+}   
+#lorem{
+    color: blue;
+    background-color: aliceblue;
+}     
+#ipsum{
+    color: blue;
+    background-color: aliceblue;
+}
+.ologo{
+    text-decoration: line-through;
+}
+.dark{
+    text-decoration: underline;
+}
+.form{
+    background-image: url(./assets/Ademola-Adeleke.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-attachment: scroll; 
+}
+input, textarea{
+    background-color: transparent;
+}
+
+.food{
+    font-size: 20px;
+    background-image: url(/assets/governor.jpg);
+    background-repeat: no-repeat;
+    background-clip: text;
+    color: transparent;
+    background-size: cover;
+}
+.osunstate{
+    border: 2px indigo solid;
+    background-color: blue;
+      
+}
+.welcomee{
+    text-align: right;
+}
+.newosun{
+    text-align: center;
+}
+.target{
+    width: 50%;
+}
+button{
+    width: 200px;
+}

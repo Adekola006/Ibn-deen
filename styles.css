@@ -1,0 +1,36 @@
+*{
+    background-color: chocolate;
+    color: brown;
+}
+p, h2, form{
+    background-color: coral;
+    font-size: large;
+    border: 2px solid;
+}
+form{
+    color: brown;
+}
+input{
+    background-color: coral;
+    border-color: brown;
+}
+h2, h3, h4, h5{
+    text-align: center;
+    text-shadow: 20px;
+}
+th, td, table{
+    border: 2px solid brown;
+}
+ .welcome{
+            background-color: chocolate;
+            color: whitesmoke;
+        }
+        .introduction{
+            color: whitesmoke; 
+            background-color: chocolate;
+            text-align: center;
+        }
+        #lorem{
+            background-color: chocolate;
+            border: 5px solid brown;
+        }

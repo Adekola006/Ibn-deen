@@ -1,0 +1,51 @@
+.rootdiv{
+    width: 400px;
+    height: 500px;
+    background-color: aliceblue;
+    margin: auto;
+}
+.header{
+    background-color: rgb(206, 206, 240);
+    height: 100px;
+    text-align: center;
+    padding: 10px;
+}
+.body{
+    background-color: aliceblue;
+    height: 300px;
+    margin: 5px 0;
+}
+.footer{
+    background-color: rgb(206, 206, 240);
+    height: 100px;
+}
+.gov{
+    width: 50px;
+    border-radius: 50%;
+    border: 2px blue solid;
+}
+.name1, .name2{
+    height: 5px;
+    font-size: 15px;
+}
+.about{
+    height: 50px;
+    background-color: white;
+    border: 1px solid beige;
+    margin: 4px 3px;
+    border-radius: 10px;
+}
+.skills{
+    height: 50px;
+    background-color: white;
+    border: 1px solid beige;
+    margin: 4px 3px;
+    border-radius: 10px;
+}
+.experience{
+    height: 185px;
+    background-color: white;
+    border: 1px solid beige;
+    margin: 4px 3px;
+    border-radius: 10px;
+}
